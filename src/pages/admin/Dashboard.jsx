@@ -59,7 +59,8 @@ export default function Dashboard() {
   if (loading) return <div className="h-64 bg-muted animate-pulse" />;
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-10">
+      <h1 className="font-display text-3xl">Dashboard</h1>
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <StatCard label="Revenue" value={formatPrice(revenue)} hint="Paid orders" />
         <StatCard label="Orders" value={paid.length} hint={`${orders.length - paid.length} awaiting payment`} />
@@ -68,17 +69,17 @@ export default function Dashboard() {
       </div>
 
       <div>
-        <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-5">Revenue · last 14 days</p>
+        <p className="font-display text-lg mb-5">Revenue, last 14 days</p>
         <RevenueChart data={charts} />
       </div>
 
       <div>
-        <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-5">Order volume · last 14 days</p>
+        <p className="font-display text-lg mb-5">Order volume, last 14 days</p>
         <VolumeChart data={charts} />
       </div>
 
       <div>
-        <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-2">Recent orders</p>
+        <p className="font-display text-lg mb-2">Recent orders</p>
         {recentOrders.length === 0 ? (
           <p className="text-sm text-muted-foreground py-6">No orders yet.</p>
         ) : (
@@ -92,7 +93,7 @@ export default function Dashboard() {
 
       <div className="grid md:grid-cols-2 gap-10">
         <div>
-          <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-4">Top sellers</p>
+          <p className="font-display text-lg mb-4">Top sellers</p>
           {topProducts.length === 0 ? (
             <p className="text-sm text-muted-foreground">No sales yet.</p>
           ) : (
@@ -109,7 +110,7 @@ export default function Dashboard() {
 
         <div>
           <div className="flex items-center justify-between gap-4 mb-4">
-            <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Low stock</p>
+            <p className="font-display text-lg">Low stock</p>
             <ExportInventoryButton products={products} />
           </div>
           {lowStock.length === 0 ? (
