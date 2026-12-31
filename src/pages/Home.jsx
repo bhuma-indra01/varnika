@@ -40,7 +40,7 @@ export default function Home() {
       </section>
       <section id="about" className="max-w-7xl mx-auto px-5 md:px-10 pt-24 grid md:grid-cols-2 gap-6 scroll-mt-20">
         <h2 className="font-display text-3xl md:text-4xl">About the creator</h2>
-        <p className="text-lg text-muted-foreground max-w-xl">I am starting my journey as a digital products creator. Every product here is made to be clear, useful and easy to put into practice.</p>
+        <p className="text-lg text-muted-foreground max-w-xl">I am documenting my journey as a digital product creator, with a focus on real value. <a href="/about" className="text-accent underline">Read my story</a></p>
       </section>
     </>
   );

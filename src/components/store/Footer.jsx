@@ -13,6 +13,8 @@ export default function Footer() {
         </div>
         <nav className="flex gap-6 text-sm">
           <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+          <Link to="/journey">Journey</Link>
           <Link to="/orders">My orders</Link>
           <Link to="/login">Log in</Link>
         </nav>

@@ -91,7 +91,7 @@ export default function ShippingLabel({ order }) {
   const open = async () => {
     try {
       const [brand, settings] = await Promise.all([db.getBrand(), db.getDeliverySettings()]);
-      setImage(draw(order, { name: brand.name || "MIM COLLECTIVE SERVICES", from_address: settings.from_address }));
+      setImage(draw(order, { name: brand.name || "MIM DIGITAL WORK", from_address: settings.from_address }));
     } catch (e) { window.alert(e.message); }
   };
   const print = () => {

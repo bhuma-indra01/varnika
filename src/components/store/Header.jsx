@@ -55,6 +55,8 @@ export default function Header() {
           <nav className="absolute right-3 top-full mt-1 w-48 py-1 rounded border border-border bg-card shadow-lg text-sm">
             <button className={item} onClick={pick(() => navigate("/"))}>Home</button>
             <button className={item} onClick={pick(shop)}>Shop</button>
+            <button className={item} onClick={pick(() => navigate("/about"))}>About me</button>
+            <button className={item} onClick={pick(() => navigate("/journey"))}>My journey</button>
             <button className={item} onClick={pick(() => navigate("/orders"))}>My orders</button>
             <button className={item} onClick={pick(() => setOpen(true))}>Cart{count > 0 ? ` (${count})` : ""}</button>
             <button className={item} onClick={pick(user ? logout : () => navigate("/login"))}>{user ? "Log out" : "Log in"}</button>

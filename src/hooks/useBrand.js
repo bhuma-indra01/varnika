@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { db } from "@/api/db";
 
-const DEFAULTS = { name: "MIM COLLECTIVE SERVICES", url: "", tagline: "" };
+const DEFAULTS = { name: "MIM DIGITAL WORK", url: "", tagline: "" };
 let request; // one request shared by the header, footer and every product card
 
 export default function useBrand() {

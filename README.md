@@ -1,4 +1,4 @@
-# MIM COLLECTIVE SERVICES
+# MIM DIGITAL WORK
 
 ```
 npm install

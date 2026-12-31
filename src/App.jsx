@@ -22,7 +22,8 @@ import Cancellations from '@/pages/admin/Cancellations';
 import Orders from '@/pages/admin/Orders';
 import Customers from '@/pages/admin/Customers';
 import CustomerDetail from '@/pages/admin/CustomerDetail';
-// Add page imports here
+import About from '@/pages/About';
+import Journey from '@/pages/Journey';
 
 const AdminArea = () => {
   const { user, authChecked } = useAuth();
@@ -59,6 +60,8 @@ const AuthenticatedApp = () => {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/journey" element={<Journey />} />
           <Route path="/orders" element={<MyOrders />} />
           <Route path="/product/:id" element={<ProductDetail />} />
           <Route path="/checkout" element={<Checkout />} />
