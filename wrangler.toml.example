@@ -1,0 +1,12 @@
+name = "mim-digital-studio"
+compatibility_date = "2026-12-31"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mim-digital-studio"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "mim-digital-studio-files"

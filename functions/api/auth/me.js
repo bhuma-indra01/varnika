@@ -1,0 +1,1 @@
+import {admin,json} from '../../_shared/auth.js';export async function onRequestGet({request,env}){const user=await admin(request,env);return user?json({user:{email:user.email,name:user.name,picture:user.picture}}):json({error:'Unauthorised'},401)}

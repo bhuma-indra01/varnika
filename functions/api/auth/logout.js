@@ -1,0 +1,1 @@
+import {cookie,sha,clearCookie,json} from '../../_shared/auth.js';export async function onRequestPost({request,env}){const token=cookie(request,'mim_admin');if(token&&env.DB)await env.DB.prepare('DELETE FROM admin_sessions WHERE token_hash=?').bind(await sha(token)).run();return json({ok:true},200,{ 'Set-Cookie':clearCookie('mim_admin')})}
