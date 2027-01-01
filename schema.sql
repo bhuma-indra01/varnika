@@ -32,3 +32,8 @@ CREATE TABLE IF NOT EXISTS orders (
  created_at INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_orders_email ON orders(email);
+
+CREATE TABLE IF NOT EXISTS subscribers (
+ email TEXT PRIMARY KEY,
+ created_at INTEGER NOT NULL
+);
