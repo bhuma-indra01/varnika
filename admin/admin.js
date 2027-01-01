@@ -16,3 +16,22 @@ boot();
 
 const content=$('#content');
 new MutationObserver(()=>{const wrap=content.querySelector('.table-wrap');if(!wrap||state.view==='overview'||content.querySelector('.search'))return;const s=document.createElement('input');s.type='search';s.className='search';s.placeholder='Search this list';s.setAttribute('aria-label','Search this list');s.oninput=()=>{const q=s.value.toLowerCase();wrap.querySelectorAll('tbody tr').forEach(r=>r.classList.toggle('hidden',!r.textContent.toLowerCase().includes(q)))};wrap.before(s)}).observe(content,{childList:true,subtree:true});
+
+const oldNotice = notice;
+notice = (msg, error) => { if (error) alert(msg); oldNotice(msg, error); };
+
+const oldSubmit = $('#item-form').onsubmit;
+$('#item-form').onsubmit = async e => {
+  e.preventDefault();
+  const btn = e.submitter;
+  btn.disabled = true;
+  btn.textContent = 'Saving…';
+  try {
+    await oldSubmit(e);
+  } catch (err) {
+    alert('Save failed: ' + err.message);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Save changes';
+  }
+};
